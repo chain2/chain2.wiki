@@ -1,6 +1,3 @@
-Welcome to the chain2 wiki!
----------------------
-
 chain2 is an experimental SHA256 altcoin designed to explore the performance of the Real-Time Targeting (RTT) difficulty adjustment algorithm ([research](/specifications/rtt.pdf), [implementation](https://github.com/chain2/chain2/pull/6)).
 
 [Download](https://github.com/chain2/chain2/releases)
