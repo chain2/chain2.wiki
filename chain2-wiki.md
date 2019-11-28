@@ -17,6 +17,7 @@ Resources
 - Explorer http://explorer.chain2.org
 - Explorer http://iquidus.chain2.org
 - Chat https://discord.gg/pydVnNh
+- Faucet http://faucet.chain2.org
 
 Consensus Rules
 ---------------------
