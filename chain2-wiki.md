@@ -9,8 +9,6 @@ With [slight modifications to ckpool](https://bitbucket.org/dgenr8/ckpool/commit
 
 - Pool https://gnark-mining.com<br>
   -a sha256 -o stratum+tcp://gnark-mining.com:3330 -u wallet -p c=CTWO
-- Pool https://pool.gpuhot.com<br>
-  -a sha256 -o stratum+tcp://pool.gpuhot.com:5250 -u wallet -p c=CTWO
 
 Resources
 ---------------------
