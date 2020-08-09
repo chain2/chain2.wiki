@@ -5,7 +5,7 @@ chain2 is an experimental SHA256 altcoin designed to explore the performance of 
 
 Mining
 ---------------------
-With [slight modifications to ckpool](https://bitbucket.org/dgenr8/ckpool/commits/05f073b5d8ad336b00c25fab5246c796749666ce), it can allow mining chain2 in a reasonable way with no stratum client modifications needed.  But RTT will benefit most from a bit more specialized software that knows how to evolve the target without needing a new template each second.
+Slight modifications to pool software ([ckpool](https://bitbucket.org/dgenr8/ckpool/commits/05f073b5d8ad336b00c25fab5246c796749666ce), [yiimp](https://github.com/dgenr8/yiimp-1/commits/next)), allow it to mine chain2 in a reasonable way, with no stratum client modifications needed.  But RTT will benefit most from a bit more specialized software that knows how to evolve the target without needing a new template each second.
 
 - Pool https://mcpool.chain2.org/
   -a sha256 -o stratum+tcp://stratum.mcpool.chain2.org:3330 -u -p c=CTWO
@@ -23,6 +23,7 @@ Consensus Rules
    - Has BIP143, 32MB blocks, etc.
 - Real-Time Targeting
 - CHECKDATASIG activation at 75% support over 90 days (BIP135)
+   * Activated 2020-07-29 12:14:35
 - Gradual max block size adjustment by miners (BIP100)
 
 Other Notable Features
