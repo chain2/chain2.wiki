@@ -10,6 +10,11 @@ Slight modifications to pool software ([ckpool](https://bitbucket.org/dgenr8/ckp
 - Pool https://mcpool.chain2.org/
   -a sha256 -o stratum+tcp://stratum.mcpool.chain2.org:3330 -u -p c=CTWO
 
+Markets
+---------------------
+- https://altmarkets.io/trading/ctwobtc
+- https://altmarkets.io/trading/ctwoeth
+
 Resources
 ---------------------
 - Explorer http://explorer.chain2.org
