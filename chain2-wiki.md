@@ -12,11 +12,7 @@ Slight modifications to pool software ([ckpool](https://bitbucket.org/dgenr8/ckp
 
 Markets
 ---------------------
-BTC
-- https://altmarkets.io/trading/ctwobtc
 - https://freiexchange.com/market/CTWO/BTC
-ETH
-- https://altmarkets.io/trading/ctwoeth
 
 Resources
 ---------------------
